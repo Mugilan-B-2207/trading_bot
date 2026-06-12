@@ -1,0 +1,73 @@
+2026-06-12 11:40:07,667 - trading_bot - DEBUG - Initializing Binance Client (Testnet)
+2026-06-12 11:40:09,506 - trading_bot - DEBUG - Successfully connected to Binance Futures Testnet.
+2026-06-12 11:40:09,506 - trading_bot - INFO - Preparing MARKET BUY order for 0.1 BTCUSDT
+2026-06-12 11:40:09,506 - trading_bot - DEBUG - Request payload: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.1}
+2026-06-12 11:40:09,659 - trading_bot - ERROR - Binance API Error (Code 401): Invalid API-key, IP, or permissions for action
+2026-06-12 11:57:08,286 - trading_bot - DEBUG - Initializing Binance Client (Testnet)
+2026-06-12 11:57:09,069 - trading_bot - DEBUG - Successfully connected to Binance Futures Testnet.
+2026-06-12 11:57:09,069 - trading_bot - INFO - Preparing MARKET BUY order for 0.1 BTCUSDT
+2026-06-12 11:57:09,084 - trading_bot - DEBUG - Request payload: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.1}
+2026-06-12 11:57:09,213 - trading_bot - ERROR - Binance API Error (Code 401): Invalid API-key, IP, or permissions for action
+2026-06-12 11:58:08,347 - trading_bot - DEBUG - Initializing Binance Client (Testnet)
+2026-06-12 11:58:09,475 - trading_bot - DEBUG - Successfully connected to Binance Futures Testnet.
+2026-06-12 11:58:09,475 - trading_bot - INFO - Preparing MARKET BUY order for 0.1 BTCUSDT
+2026-06-12 11:58:09,475 - trading_bot - DEBUG - Request payload: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.1}
+2026-06-12 11:58:09,632 - trading_bot - ERROR - Binance API Error (Code 401): Invalid API-key, IP, or permissions for action
+2026-06-12 11:59:53,712 - trading_bot - DEBUG - Initializing Binance Client (Testnet)
+2026-06-12 11:59:54,684 - trading_bot - DEBUG - Successfully connected to Binance Futures Testnet.
+2026-06-12 11:59:54,684 - trading_bot - INFO - Preparing MARKET BUY order for 0.1 BTCUSDT
+2026-06-12 11:59:54,684 - trading_bot - DEBUG - Request payload: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.1}
+2026-06-12 11:59:54,835 - trading_bot - ERROR - Binance API Error (Code 401): Invalid API-key, IP, or permissions for action
+2026-06-12 13:03:12,396 - trading_bot - DEBUG - Initializing Binance Client (Testnet)
+2026-06-12 13:03:13,769 - trading_bot - DEBUG - Successfully connected to Binance Futures Testnet.
+2026-06-12 13:03:13,769 - trading_bot - INFO - Preparing MARKET BUY order for 0.1 BTCUSDT
+2026-06-12 13:03:13,769 - trading_bot - DEBUG - Request payload: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.1}
+2026-06-12 13:03:13,968 - trading_bot - ERROR - Binance API Error (Code 400): Margin is insufficient.
+2026-06-12 13:04:03,701 - trading_bot - DEBUG - Initializing Binance Client (Testnet)
+2026-06-12 13:04:04,787 - trading_bot - DEBUG - Successfully connected to Binance Futures Testnet.
+2026-06-12 13:04:04,787 - trading_bot - INFO - Preparing MARKET BUY order for 0.001 BTCUSDT
+2026-06-12 13:04:04,787 - trading_bot - DEBUG - Request payload: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-06-12 13:04:04,942 - trading_bot - ERROR - Binance API Error (Code 400): Margin is insufficient.
+2026-06-12 13:04:34,642 - trading_bot - DEBUG - Initializing Binance Client (Testnet)
+2026-06-12 13:04:36,818 - trading_bot - DEBUG - Successfully connected to Binance Futures Testnet.
+2026-06-12 13:04:36,818 - trading_bot - INFO - Preparing MARKET BUY order for 0.0005 BTCUSDT
+2026-06-12 13:04:36,818 - trading_bot - DEBUG - Request payload: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.0005}
+2026-06-12 13:04:37,004 - trading_bot - ERROR - Binance API Error (Code 400): Order's notional must be no smaller than 50 (unless you choose reduce only).
+2026-06-12 13:14:20,522 - trading_bot - DEBUG - Initializing Binance Client (Testnet)
+2026-06-12 13:14:21,468 - trading_bot - DEBUG - Successfully connected to Binance Futures Testnet.
+2026-06-12 13:14:21,468 - trading_bot - INFO - Preparing MARKET BUY order for 0.001 BTCUSDT
+2026-06-12 13:14:21,469 - trading_bot - DEBUG - Request payload: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-06-12 13:14:21,597 - trading_bot - INFO - Order executed successfully!
+2026-06-12 13:14:21,597 - trading_bot - INFO - Details -> OrderID: 15005437492 | Status: NEW | Executed: 0.0000 | Avg Price: 0.0
+2026-06-12 13:15:12,442 - trading_bot - DEBUG - Initializing Binance Client (Testnet)
+2026-06-12 13:15:13,272 - trading_bot - DEBUG - Successfully connected to Binance Futures Testnet.
+2026-06-12 13:15:13,272 - trading_bot - INFO - Preparing LIMIT SELL order for 0.001 BTCUSDT
+2026-06-12 13:15:13,272 - trading_bot - DEBUG - Request payload: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 200000.0, 'timeInForce': 'GTC'}
+2026-06-12 13:15:13,485 - trading_bot - INFO - Order executed successfully!
+2026-06-12 13:15:13,485 - trading_bot - INFO - Details -> OrderID: 15005492228 | Status: NEW | Executed: 0.0000 | Avg Price: 0.0
+2026-06-12 13:15:55,986 - trading_bot - DEBUG - Initializing Binance Client (Testnet)
+2026-06-12 13:15:57,114 - trading_bot - DEBUG - Successfully connected to Binance Futures Testnet.
+2026-06-12 13:15:57,114 - trading_bot - INFO - Preparing MARKET BUY order for 0.001 BTCUSDT
+2026-06-12 13:15:57,115 - trading_bot - DEBUG - Request payload: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-06-12 13:15:57,301 - trading_bot - INFO - Order executed successfully!
+2026-06-12 13:15:57,301 - trading_bot - INFO - Details -> OrderID: 15005526975 | Status: NEW | Executed: 0.0000 | Avg Price: 0.0
+2026-06-12 13:16:10,974 - trading_bot - DEBUG - Initializing Binance Client (Testnet)
+2026-06-12 13:16:12,060 - trading_bot - DEBUG - Successfully connected to Binance Futures Testnet.
+2026-06-12 13:16:12,060 - trading_bot - INFO - Preparing LIMIT BUY order for 0.001 BTCUSDT
+2026-06-12 13:16:12,060 - trading_bot - DEBUG - Request payload: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.001, 'price': 50000.0, 'timeInForce': 'GTC'}
+2026-06-12 13:16:12,208 - trading_bot - INFO - Order executed successfully!
+2026-06-12 13:16:12,209 - trading_bot - INFO - Details -> OrderID: 15005538043 | Status: NEW | Executed: 0.0000 | Avg Price: 0.0
+2026-06-12 13:23:37,300 - trading_bot - DEBUG - Initializing Binance Client (Testnet)
+2026-06-12 13:23:38,479 - trading_bot - DEBUG - Successfully connected to Binance Futures Testnet.
+2026-06-12 13:23:38,480 - trading_bot - INFO - Preparing MARKET BUY order for 0.001 BTCUSDT
+2026-06-12 13:23:38,480 - trading_bot - DEBUG - Request payload: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-06-12 13:23:40,112 - trading_bot - INFO - Order executed successfully!
+2026-06-12 13:23:40,113 - trading_bot - INFO - Details -> OrderID: 15005932850 | Status: FILLED | Executed: 0.0010 | Avg Price: 62998.800000
+2026-06-12 13:23:40,113 - trading_bot - DEBUG - Order Response: {'orderId': 15005932850, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': '5u39jyctsgzB1blHNmtIKp', 'price': '0.00', 'avgPrice': '62998.800000', 'origQty': '0.0010', 'executedQty': '0.0010', 'cumQuote': '62.998800', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'time': 1781250819010, 'updateTime': 1781250819010}
+2026-06-12 13:23:51,973 - trading_bot - DEBUG - Initializing Binance Client (Testnet)
+2026-06-12 13:23:53,282 - trading_bot - DEBUG - Successfully connected to Binance Futures Testnet.
+2026-06-12 13:23:53,282 - trading_bot - INFO - Preparing LIMIT BUY order for 0.001 BTCUSDT
+2026-06-12 13:23:53,283 - trading_bot - DEBUG - Request payload: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.001, 'price': 50000.0, 'timeInForce': 'GTC'}
+2026-06-12 13:23:54,645 - trading_bot - INFO - Order executed successfully!
+2026-06-12 13:23:54,646 - trading_bot - INFO - Details -> OrderID: 15005941656 | Status: NEW | Executed: 0.0000 | Avg Price: 0.00
+2026-06-12 13:23:54,646 - trading_bot - DEBUG - Order Response: {'orderId': 15005941656, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': '1truHVDcZrOJYalI7Ad1AK', 'price': '50000.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'time': 1781250833817, 'updateTime': 1781250833817}
